@@ -1,0 +1,13 @@
+{
+  "train_rows": 71118,
+  "val_rows": 9686,
+  "test_rows": 15666,
+  "test_delay_rate": 0.0619,
+  "optimal_threshold": 0.4322,
+  "test_roc_auc": 0.667,
+  "test_pr_auc": 0.0906,
+  "test_precision": 0.0934,
+  "test_recall": 0.3093,
+  "test_f1": 0.1435,
+  "test_brier_score": 0.166
+}
